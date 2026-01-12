@@ -1,12 +1,9 @@
 # cjwing
 
-> 数据科学、机器学习初学者
+> 数据科学、机器学习初学者，欢迎就时序预测（TF）、异常检测（AD）等方向同我进行交流。
 
 <br>
 <br>
 <br>
 
-<div style="display: flex; align-items: center; gap: 10px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kafka2006&locale=cn&line_height=33&show_icons=true&hide=&theme=&rank_icon=github&card_width=495&height=250" style="height: 230px;" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kafka2006&locale=cn&line_height=33&theme=&langs_count=5&layout=pie&card_width=495&height=250" style="height: 230px;" />
-</div>
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
